@@ -225,7 +225,7 @@ function App() {
                 </div>
               </div>
               <p className="text-slate-400 leading-relaxed font-light text-lg">
-                Completed with First Class Honours, receiving comprehensive training in health information management, healthcare systems, research methodology, data analysis, and professional ethics. The programme developed strong analytical, organizational, and problem-solving skills, with practical exposure to records management and evidence-based practice.
+                Completed with First Class Honours, receiving comprehensive training in Health Information Management, healthcare systems, research methodology, data analysis, and professional ethics. The programme developed strong analytical, organizational, and problem-solving skills, with practical exposure to records management and evidence-based practice.
               </p>
             </div>
           </div>
